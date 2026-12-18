@@ -1,0 +1,47 @@
+/* ==========================================
+   GLOBAL DESIGN TOKENS
+   Central place for colors, gradients,
+   shadows, fonts and transitions used
+   across every stylesheet in the app.
+========================================== */
+
+:root {
+
+  /* Brand colors */
+  --primary: #6366f1;
+  --primary-dark: #4338ca;
+  --secondary: #8b5cf6;
+
+  /* Status colors */
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #6366f1, #8b5cf6);
+  --gradient-success: linear-gradient(135deg, #22c55e, #16a34a);
+  --gradient-danger: linear-gradient(135deg, #ef4444, #dc2626);
+  --gradient-warning: linear-gradient(135deg, #f59e0b, #f97316);
+
+  /* Neutrals */
+  --black: #111827;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-600: #6b7280;
+
+  /* Surfaces */
+  --body-bg: #f4f7ff;
+  --card: #ffffff;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(17, 24, 39, 0.06);
+  --shadow: 0 10px 25px rgba(17, 24, 39, 0.08);
+  --shadow-hover: 0 20px 45px rgba(99, 102, 241, 0.25);
+  --shadow-lg: 0 25px 60px rgba(17, 24, 39, 0.15);
+
+  /* Typography */
+  --font: "Poppins", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* Motion */
+  --transition: 0.3s ease;
+}

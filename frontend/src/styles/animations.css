@@ -1,0 +1,296 @@
+/* ===========================
+   Fade Animations
+=========================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* ===========================
+   Slide Up
+=========================== */
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.6s ease;
+}
+
+/* ===========================
+   Slide Down
+=========================== */
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-down {
+  animation: slideDown 0.6s ease;
+}
+
+/* ===========================
+   Slide Left
+=========================== */
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-left {
+  animation: slideLeft .6s ease;
+}
+
+/* ===========================
+   Slide Right
+=========================== */
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-right {
+  animation: slideRight .6s ease;
+}
+
+/* ===========================
+   Zoom
+=========================== */
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.zoom-in {
+  animation: zoomIn .5s ease;
+}
+
+/* ===========================
+   Floating
+=========================== */
+
+@keyframes floating {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.floating {
+  animation: floating 3s infinite ease-in-out;
+}
+
+/* ===========================
+   Pulse
+=========================== */
+
+@keyframes pulse {
+
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+/* ===========================
+   Rotate
+=========================== */
+
+@keyframes rotate {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+.rotate {
+  animation: rotate 10s linear infinite;
+}
+
+/* ===========================
+   Bounce
+=========================== */
+
+@keyframes bounce {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+}
+
+.bounce {
+  animation: bounce 1.2s infinite;
+}
+
+/* ===========================
+   Gradient Background
+=========================== */
+
+@keyframes gradient {
+
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+
+}
+
+.gradient-bg {
+
+  background: linear-gradient(
+      -45deg,
+      #4f46e5,
+      #7c3aed,
+      #2563eb,
+      #9333ea
+  );
+
+  background-size: 400% 400%;
+
+  animation: gradient 12s ease infinite;
+
+}
+
+/* ===========================
+   Card Hover
+=========================== */
+
+.card-hover {
+
+  transition: .35s ease;
+
+}
+
+.card-hover:hover {
+
+  transform: translateY(-10px);
+
+  box-shadow: var(--shadow-hover);
+
+}
+
+/* ===========================
+   Button Hover
+=========================== */
+
+.btn-hover {
+
+  transition: .3s;
+
+}
+
+.btn-hover:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 12px 25px rgba(99,102,241,.35);
+
+}
+
+/* ===========================
+   Glass Effect
+=========================== */
+
+.glass {
+
+  background: rgba(255,255,255,.25);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border:1px solid rgba(255,255,255,.2);
+
+}
+
+/* ===========================
+   Page Animation
+=========================== */
+
+.page-animation {
+
+  animation: fadeIn .5s ease;
+
+}

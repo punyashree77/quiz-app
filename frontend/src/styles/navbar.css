@@ -1,0 +1,490 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar {
+  width: 100%;
+  height: 75px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 45px;
+
+  position: sticky;
+  top: 0;
+  z-index: 999;
+
+  background: rgba(255,255,255,.85);
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border-bottom: 1px solid rgba(0,0,0,.08);
+
+  box-shadow: 0 8px 25px rgba(0,0,0,.05);
+}
+
+/* ===========================
+LOGO
+=========================== */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.logo h2{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    background:linear-gradient(
+    135deg,
+    #6366f1,
+    #8b5cf6);
+
+    background-clip:text;
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+/* ===========================
+LEFT
+=========================== */
+
+.nav-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:50px;
+
+}
+
+/* ===========================
+RIGHT
+=========================== */
+
+.nav-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+/* ===========================
+LINKS
+=========================== */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.nav-links a{
+
+    position:relative;
+
+    font-weight:500;
+
+    color:#374151;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#6366f1;
+
+}
+
+/* underline */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:3px;
+
+    background:#6366f1;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+.nav-links a.active{
+
+    color:#6366f1;
+
+}
+
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+/* ===========================
+PROFILE
+=========================== */
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.profile img{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #6366f1;
+
+}
+
+.profile span{
+
+    font-weight:600;
+
+}
+
+/* ===========================
+USER CIRCLE
+=========================== */
+
+.avatar{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+    135deg,
+    #6366f1,
+    #8b5cf6);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-weight:700;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+ICONS
+=========================== */
+
+.nav-icon{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.nav-icon:hover{
+
+    background:#6366f1;
+
+    color:white;
+
+    transform:translateY(-4px);
+
+}
+
+/* ===========================
+BUTTON
+=========================== */
+
+.logout-btn{
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:50px;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    background:linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626);
+
+    transition:.3s;
+
+}
+
+.logout-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(239,68,68,.35);
+
+}
+
+/* ===========================
+MENU
+=========================== */
+
+.menu{
+
+    display:none;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.navbar{
+
+padding:20px;
+
+}
+
+.nav-links{
+
+display:none;
+
+}
+
+.menu{
+
+display:flex;
+
+font-size:28px;
+
+cursor:pointer;
+
+}
+
+.profile span{
+
+display:none;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.navbar{
+
+height:70px;
+
+padding:15px;
+
+}
+
+.logo h2{
+
+font-size:24px;
+
+}
+
+.logout-btn{
+
+padding:10px 18px;
+
+font-size:14px;
+
+}
+
+.avatar{
+
+width:40px;
+height:40px;
+
+}
+
+}
+/* ===========================
+MOBILE DROPDOWN MENU
+=========================== */
+
+.mobile-nav{
+
+    position:absolute;
+
+    top:100%;
+
+    left:0;
+
+    width:100%;
+
+    background:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:20px 25px 25px;
+
+    gap:4px;
+
+    box-shadow:0 20px 35px rgba(17,24,39,.12);
+
+    border-bottom-left-radius:20px;
+
+    border-bottom-right-radius:20px;
+
+    animation:mobileNavIn .25s ease;
+
+}
+
+@keyframes mobileNavIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-10px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.mobile-nav a{
+
+    padding:14px 10px;
+
+    font-weight:600;
+
+    color:#111827;
+
+    border-bottom:1px solid #f1f1f6;
+
+}
+
+.mobile-nav a:hover{
+
+    color:#6366f1;
+
+}
+
+.mobile-nav a.active{
+
+    color:#6366f1;
+
+}
+
+.mobile-nav .mobile-user-row{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:14px 10px;
+
+    border-bottom:1px solid #f1f1f6;
+
+    font-weight:600;
+
+}
+
+.mobile-nav button,
+.mobile-nav .mobile-cta{
+
+    margin-top:12px;
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+.menu{
+
+    color:#111827;
+}

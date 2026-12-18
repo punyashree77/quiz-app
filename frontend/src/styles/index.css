@@ -1,0 +1,19 @@
+@import "./variables.css";
+@import "./global.css";
+@import "./utilities.css";
+@import "./buttons.css";
+
+@import "./animations.css";
+@import "./cards.css";
+@import "./form.css";
+@import "./tables.css";
+
+@import "./navbar.css";
+@import "./dashboard.css";
+@import "./quiz.css";
+@import "./leaderboard.css";
+@import "./profile.css";
+@import "./result.css";
+@import "./admin.css";
+
+@import "./App.css";

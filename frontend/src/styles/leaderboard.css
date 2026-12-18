@@ -1,0 +1,437 @@
+/* ==========================================
+   LEADERBOARD PAGE
+========================================== */
+
+.leaderboard{
+
+    width:100%;
+    min-height:100vh;
+
+    padding:40px;
+
+    background:#f8faff;
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.leaderboard-header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.leaderboard-header h1{
+
+    font-size:42px;
+
+    color:#111827;
+
+    margin-bottom:10px;
+
+}
+
+.leaderboard-header p{
+
+    color:#6b7280;
+
+    font-size:18px;
+
+}
+
+/* ==========================================
+   PODIUM
+========================================== */
+
+.podium{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-end;
+
+    gap:25px;
+
+    margin:50px 0;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================
+   PODIUM CARD
+========================================== */
+
+.podium-card{
+
+    width:240px;
+
+    background:white;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    padding:30px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+.podium-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/* ==========================================
+   FIRST
+========================================== */
+
+.first{
+
+    height:340px;
+
+    border-top:8px solid #f59e0b;
+
+}
+
+.first::before{
+
+    content:"👑";
+
+    position:absolute;
+
+    top:-28px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:45px;
+
+}
+
+/* ==========================================
+   SECOND
+========================================== */
+
+.second{
+
+    height:290px;
+
+    border-top:8px solid #9ca3af;
+
+}
+
+/* ==========================================
+   THIRD
+========================================== */
+
+.third{
+
+    height:260px;
+
+    border-top:8px solid #b45309;
+
+}
+
+/* ==========================================
+   AVATAR
+========================================== */
+
+.leader-avatar{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+/* ==========================================
+   NAME
+========================================== */
+
+.leader-name{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    color:#111827;
+
+}
+
+/* ==========================================
+   SCORE
+========================================== */
+
+.leader-score{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#6366f1;
+
+    margin-bottom:12px;
+
+}
+
+/* ==========================================
+   BADGE
+========================================== */
+
+.medal{
+
+    display:inline-block;
+
+    padding:8px 20px;
+
+    border-radius:50px;
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+.gold{
+
+    background:#f59e0b;
+
+}
+
+.silver{
+
+    background:#9ca3af;
+
+}
+
+.bronze{
+
+    background:#b45309;
+
+}
+
+/* ==========================================
+   TABLE SECTION
+========================================== */
+
+.leaderboard-table{
+
+    margin-top:50px;
+
+}
+
+/* ==========================================
+   PLAYER ROW
+========================================== */
+
+.player{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.player-image{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-weight:700;
+
+}
+
+/* ==========================================
+   TROPHY ICON
+========================================== */
+
+.trophy{
+
+    color:#f59e0b;
+
+    font-size:24px;
+
+}
+
+/* ==========================================
+   FILTER
+========================================== */
+
+.leader-filter{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.leader-filter select{
+
+    width:220px;
+
+    height:48px;
+
+    border:2px solid #ddd;
+
+    border-radius:12px;
+
+    padding:0 15px;
+
+    outline:none;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.podium{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.first,
+.second,
+.third{
+
+height:auto;
+
+width:100%;
+
+max-width:420px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.leaderboard{
+
+padding:20px;
+
+}
+
+.leaderboard-header h1{
+
+font-size:34px;
+
+}
+
+.leader-filter{
+
+flex-direction:column;
+
+align-items:stretch;
+
+}
+
+.leader-filter select{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.leaderboard-header h1{
+
+font-size:28px;
+
+}
+
+.podium-card{
+
+padding:20px;
+
+}
+
+.leader-avatar{
+
+width:75px;
+height:75px;
+
+font-size:28px;
+
+}
+
+.leader-score{
+
+font-size:24px;
+
+}
+
+}
